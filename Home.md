@@ -1,4 +1,5 @@
 ## What is HM
-HM is my initial, but it becomes HuMan tool when many people like it.
-hmtools will evolve to something that relate Human and Machines. 
+HM is my initial.
+It will become HuMan tools when many people like use it.
+It will evolve to something that help Human and Machine communication.
 
